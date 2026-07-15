@@ -11,7 +11,7 @@ const About = () => {
           </div>
           <div className="about-text">
             <p>
-              Hello! I'm <strong>Arthur General</strong>, currently a 3rd-year student at <strong>Davao del Norte State College</strong>. My journey into software development began with a deep curiosity for how digital things work. Since then, I've been diving into code, building intuitive and functional web applications while constantly eager to learn more.
+              Hello! I'm <strong>Arthur General</strong>, currently a 4th-year student at <strong>Davao del Norte State College</strong>. My journey into software development began with a curiosity for how digital things work. Since then, I've been diving into code, building intuitive and functional web applications while constantly eager to learn more.
             </p>
             <p>
               Balancing my studies with personal projects, I thrive on turning complex problems into clean, accessible user interfaces. When I'm not coding or studying for my classes, you'll probably find me exploring new web technologies, experimenting with design layouts, or enjoying a good cup of coffee.

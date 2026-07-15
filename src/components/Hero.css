@@ -91,12 +91,23 @@
   gap: 25px;
 }
 
-.hero-socials a {
+.hero-github-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
 }
 
-.hero-socials a:hover {
+.hero-github-link:hover {
   color: var(--text-light);
+}
+
+.hero-github-name {
+  letter-spacing: 0.5px;
 }
 
 .hero-image-wrapper {
