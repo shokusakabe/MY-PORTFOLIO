@@ -32,48 +32,6 @@ const DEFAULT_CERTIFICATES: Certificate[] = [
     skills: ['Network Switching', 'IP Routing', 'Wireless LAN', 'VLANs', 'STP', 'EtherChannel'],
     signature: 'Jonilyn Dabalos',
     signerTitle: 'Instructor\nDavao Del Norte State College'
-  },
-  {
-    id: '2',
-    title: 'Responsive Web Design Certification',
-    issuer: 'freeCodeCamp',
-    issueDate: '2025-10-14',
-    expiryDate: 'Lifetime',
-    credentialId: 'FCC-RWD-771',
-    category: 'Web Dev',
-    status: 'Verified',
-    recipient: 'Arthur Jhun General',
-    skills: ['HTML5', 'CSS3', 'Responsive Design', 'Flexbox/Grid', 'Web Accessibility'],
-    signature: 'Quincy Larson',
-    signerTitle: 'Founder, freeCodeCamp'
-  },
-  {
-    id: '3',
-    title: 'Introduction to Front-End Development',
-    issuer: 'Meta / Coursera',
-    issueDate: '2025-12-05',
-    expiryDate: 'Lifetime',
-    credentialId: 'META-FE-101',
-    category: 'Web Dev',
-    status: 'Verified',
-    recipient: 'Arthur Jhun General',
-    skills: ['React', 'HTML/CSS', 'UI/UX Fundamentals', 'Web Development Tools'],
-    signature: 'Meta Staff Instructor',
-    signerTitle: 'Lead Instructor, Meta'
-  },
-  {
-    id: '4',
-    title: 'JavaScript Algorithms and Data Structures',
-    issuer: 'freeCodeCamp',
-    issueDate: '2026-02-28',
-    expiryDate: 'Lifetime',
-    credentialId: 'FCC-JS-882',
-    category: 'Programming',
-    status: 'Verified',
-    recipient: 'Arthur Jhun General',
-    skills: ['ES6', 'Object Oriented Programming', 'Basic Data Structures', 'Algorithms'],
-    signature: 'Quincy Larson',
-    signerTitle: 'Founder, freeCodeCamp'
   }
 ];
 
@@ -375,7 +333,7 @@ const Certificates: React.FC = () => {
                   Enter a unique Credential ID to confirm the certificate details, candidate identity, and verification status.
                 </p>
                 <div className="verify-hint-chips">
-                  {['CISCO-CCNA-2025', 'FCC-RWD-771', 'META-FE-101', 'FCC-JS-882'].map(id => (
+                  {['CISCO-CCNA-2025'].map(id => (
                     <button key={id} className="hint-chip" onClick={() => setVerifyIdInput(id)}>{id}</button>
                   ))}
                 </div>
