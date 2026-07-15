@@ -193,50 +193,10 @@ const Certificates: React.FC = () => {
     <section className="certificates section-padding" id="certificates">
       <div className="section-content">
         <div className="section-header text-center">
-          <h2 className="section-title">CERTIFICATES & REGISTRY PLATFORM</h2>
+          <h2 className="section-title">CERTIFICATES</h2>
           <p className="section-subtitle">
-            Verify academic credentials, view achievements, or test-issue new completion records.
+            View verified achievements and academic credentials.
           </p>
-        </div>
-
-        {/* Platform Tabs Navigation */}
-        <div className="platform-navigation">
-          <button 
-            className={`platform-tab ${activeTab === 'gallery' ? 'active' : ''}`}
-            onClick={() => setActiveTab('gallery')}
-          >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <rect x="3" y="3" width="7" height="9"></rect>
-              <rect x="14" y="3" width="7" height="5"></rect>
-              <rect x="14" y="12" width="7" height="9"></rect>
-              <rect x="3" y="16" width="7" height="5"></rect>
-            </svg>
-            Credentials Gallery
-          </button>
-          <button 
-            className={`platform-tab ${activeTab === 'verify' ? 'active' : ''}`}
-            onClick={() => {
-              setActiveTab('verify');
-              setVerifyIdInput('');
-              setVerificationResult(null);
-              setHasSearchedVerify(false);
-            }}
-          >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-              <polyline points="22 4 12 14.01 9 11.01"></polyline>
-            </svg>
-            Verify Credential ID
-          </button>
-          <button 
-            className={`platform-tab ${activeTab === 'admin' ? 'active' : ''}`}
-            onClick={() => setActiveTab('admin')}
-          >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
-            </svg>
-            Admin Panel (Issuer)
-          </button>
         </div>
 
         {/* ==================== 1. GALLERY TAB ==================== */}
