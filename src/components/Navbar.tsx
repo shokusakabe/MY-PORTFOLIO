@@ -10,6 +10,7 @@ const Navbar = () => {
         <li><a href="#home" className="active">HOME</a></li>
         <li><a href="#about">ABOUT</a></li>
         <li><a href="#projects">PROJECTS</a></li>
+        <li><a href="#certificates">CERTIFICATES</a></li>
         <li><a href="#blog">BLOG</a></li>
         <li><a href="#contact">CONTACT</a></li>
       </ul>
